@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="bg">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Композиции • 3D пъзели</title>
+<link rel="stylesheet" href="style.css?v=27"><link rel="stylesheet" href="compose.css?v=27"></head>
+<body>
+<header><a class="brand" href="./"><svg viewBox="0 0 42 46" width="38" height="42" aria-hidden="true"><path fill="#d47837" d="M1 14 21 3l20 11-20 11Z"/><path fill="#4a8874" d="m1 19 20 11 20-11v6L21 36 1 25Z"/><path fill="#153d35" d="m1 29 20 11 20-11v5L21 45 1 34Z"/></svg>3D пъзели</a><a href="./#catalog">Към каталога ↗</a></header>
+<main>
+<div class="top"><div><h1>Композиции</h1><small>13 сцени · 300 животни · 200 декора</small></div>
+<select id="theme" aria-label="Избери сцена"></select><div class="switch"><button id="color">Цветен</button><button id="laser">Лазер</button></div></div>
+<div class="desk">
+<section>
+<div class="paper">
+<div class="row"><div class="switch"><button id="plan">Подреди</button><button id="view">3D изглед</button></div><b id="num"></b><button id="home">Начален ъгъл</button></div>
+<div id="space" hidden><img id="still" alt="Изглед на началната композиция" hidden></div>
+<div id="board"></div>
+<p id="status" role="status"></p>
+<div class="selection"><div><small id="pos"></small><strong id="active"></strong></div><a id="open">Модел и файлове ↗</a></div>
+<div class="tools"><button id="move" class="ghost">Премести</button><button id="turn" class="ghost">Обърни</button><button id="del" class="ghost">Махни</button><button id="undo">Отмени</button><button id="reset">Наново</button></div>
+</div>
+<div class="paper export"><div class="row"><strong>Изработка</strong><button class="primary" id="pack">Свали сцената · ZIP</button></div>
+<p id="how"></p>
+<div class="row"><a href="Base_cut.svg" download>Основа за рязане · SVG</a><button id="map">Схема · SVG ↓</button></div>
+<details><summary>Как се сглобява?</summary><p>Изрежи основата по червените линии. Листът е 420 × 208 мм, а сглобените 12 плочки заемат 416 × 204 мм. Всяка обща граница се реже веднъж. Провери ширината на среза с проба върху материала.</p><p>Всички модели се сглобяват от слоеве по 2 мм. Изрязването е за възрастен. Постави ги свободно върху номерираните места според плана. Фигурите са стилизирани и с различен мащаб. Някои може да се нуждаят от закрепване.</p></details>
+</div>
+</section>
+<aside class="paper" id="tray"><div class="row"><h2>Добави модел</h2><span id="results"></span></div>
+<div class="search"><input type="search" placeholder="Търси във всички модели" id="find" aria-label="Търси във всички модели"><select id="filter" aria-label="Група модели"><option value="here">За сцената</option><option value="all">Всички</option><option value="animals">Животни и герои</option><option value="young">4–8 г. · 100</option><option value="wild">Дива природа · 100</option><option value="guild">Пазители · 100</option><option value="props">Декори · 200</option></select></div>
+<p id="action"></p><div id="rack"></div></aside>
+</div>
+<small id="memo">Промените се пазят за всяка сцена в този браузър.</small>
+</main><script src="compose.js?v=27" defer></script></body></html>

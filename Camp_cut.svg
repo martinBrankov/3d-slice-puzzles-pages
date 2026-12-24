@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="300mm" height="560mm" viewBox="0 0 300 560" data-thickness="2">
+<g id="HOLES" inkscape:groupmode="layer" inkscape:label="HOLES">
+<circle id="B08_h1" cx="249.0109" cy="441.9" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="B08_h2" cx="253.0109" cy="447.4" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="B07_h1" cx="249.0109" cy="361.9" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="B07_h2" cx="253.0109" cy="367.4" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="B06_h1" cx="150.0109" cy="521.9" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="B06_h2" cx="154.0109" cy="527.4" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="B05_h1" cx="150.0109" cy="441.9" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="B05_h2" cx="154.0109" cy="447.4" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="B04_h1" cx="150.0109" cy="361.9" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="B04_h2" cx="154.0109" cy="367.4" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="B03_h1" cx="51.0109" cy="521.9" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="B03_h2" cx="55.0109" cy="527.4" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="B02_h1" cx="51.0" cy="446.4" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="B02_h2" cx="55.0" cy="451.9" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="B01_h1" cx="51.0" cy="366.4" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="B01_h2" cx="55.0" cy="371.9" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="C00_h1" cx="150.0" cy="47.4" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="C00_h2" cx="146.0" cy="52.9" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="A01_h1" cx="51.0" cy="126.4" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="A01_h2" cx="47.0" cy="131.9" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="A02_h1" cx="51.0" cy="206.4" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="A02_h2" cx="47.0" cy="211.9" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="A03_h1" cx="50.9891" cy="281.9" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="A03_h2" cx="46.9891" cy="287.4" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="A04_h1" cx="149.9891" cy="121.9" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="A04_h2" cx="145.9891" cy="127.4" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="A05_h1" cx="149.9891" cy="201.9" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="A05_h2" cx="145.9891" cy="207.4" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="A06_h1" cx="149.9891" cy="281.9" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="A06_h2" cx="145.9891" cy="287.4" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="A07_h1" cx="248.9891" cy="121.9" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="A07_h2" cx="244.9891" cy="127.4" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="A08_h1" cx="248.9891" cy="201.9" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+<circle id="A08_h2" cx="244.9891" cy="207.4" r="1.6" fill="none" stroke="#0000ff" stroke-width="0.08"/>
+</g>
+<g id="CUT" inkscape:groupmode="layer" inkscape:label="CUT">
+<polygon id="B09" data-x="299.0109" data-y="482.0" points="288.7861,545.684 288.8009,545.8917 288.6231,546.0 209.3986,546.0 209.2209,545.8917 209.1991,545.7858 245.9511,494.084 246.114,494.0 251.9077,494.0 252.0707,494.084" stroke="#ff0000" fill="none" stroke-width="0.08"/>
+<polygon id="B08" data-x="299.0109" data-y="402.0" points="288.7861,465.684 288.8009,465.8917 288.6231,466.0 209.3986,466.0 209.2209,465.8917 209.1991,465.7858 245.9511,414.084 246.114,414.0 251.9077,414.0 252.0707,414.084" stroke="#ff0000" fill="none" stroke-width="0.08"/>
+<polygon id="B07" data-x="299.0109" data-y="322.0" points="288.7861,385.684 288.8009,385.8917 288.6231,386.0 209.3986,386.0 209.2209,385.8917 209.1991,385.7858 245.9511,334.084 246.114,334.0 251.9077,334.0 252.0707,334.084" stroke="#ff0000" fill="none" stroke-width="0.08"/>
+<polygon id="B06" data-x="200.0109" data-y="482.0" points="189.7861,545.684 189.8009,545.8917 189.6231,546.0 110.3986,546.0 110.2209,545.8917 110.1991,545.7858 146.9511,494.084 147.114,494.0 152.9077,494.0 153.0707,494.084" stroke="#ff0000" fill="none" stroke-width="0.08"/>
+<polygon id="B05" data-x="200.0109" data-y="402.0" points="189.7861,465.684 189.8009,465.8917 189.6231,466.0 110.3986,466.0 110.2209,465.8917 110.1991,465.7858 146.9511,414.084 147.114,414.0 152.9077,414.0 153.0707,414.084" stroke="#ff0000" fill="none" stroke-width="0.08"/>
+<polygon id="B04" data-x="200.0109" data-y="322.0" points="189.7861,385.684 189.8009,385.8917 189.6231,386.0 110.3986,386.0 110.2209,385.8917 110.1991,385.7858 146.9511,334.084 147.114,334.0 152.9077,334.0 153.0707,334.084" stroke="#ff0000" fill="none" stroke-width="0.08"/>
+<polygon id="B03" data-x="101.0109" data-y="482.0" points="90.7861,545.684 90.8009,545.8917 90.6231,546.0 11.3986,546.0 11.2209,545.8917 11.1991,545.7858 47.9511,494.084 48.114,494.0 53.9077,494.0 54.0707,494.084" stroke="#ff0000" fill="none" stroke-width="0.08"/>
+<polygon id="B02" data-x="101.0" data-y="406.5" points="90.7752,470.184 90.79,470.3917 90.6122,470.5 11.3878,470.5 11.21,470.3917 11.2248,470.184 47.9402,418.584 48.1032,418.5 50.9944,418.4944 50.9737,417.5 35.1,417.4732 35.0,417.3 35.0,409.7 35.1,409.5268 54.8,409.5 54.9732,409.6 55.0181,419.9308" stroke="#ff0000" fill="none" stroke-width="0.08"/>
+<polygon id="B01" data-x="101.0" data-y="326.5" points="90.7752,390.184 90.79,390.3917 90.6122,390.5 11.3878,390.5 11.21,390.3917 11.2248,390.184 47.9402,338.584 48.1032,338.5 50.9944,338.4944 50.9737,337.5 35.1,337.4732 35.0,337.3 35.0,329.7 35.1,329.5268 54.8,329.5 54.9732,329.6 55.0181,339.9308" stroke="#ff0000" fill="none" stroke-width="0.08"/>
+<polygon id="C00" data-x="100.0" data-y="7.5" points="110.2248,71.184 110.21,71.3917 110.3878,71.5 189.6122,71.5 189.79,71.3917 189.7752,71.184 153.0598,19.584 152.8968,19.5 150.0056,19.4944 150.0263,18.5 165.9,18.4732 166.0,18.3 166.0,10.7 165.9,10.5268 146.2,10.5 146.0268,10.6 145.9819,20.9308" stroke="#ff0000" fill="none" stroke-width="0.08"/>
+<polygon id="A01" data-x="1.0" data-y="86.5" points="11.2248,150.184 11.21,150.3917 11.3878,150.5 90.6122,150.5 90.79,150.3917 90.7752,150.184 54.0598,98.584 53.8968,98.5 51.0056,98.4944 51.0263,97.5 66.9,97.4732 67.0,97.3 67.0,89.7 66.9,89.5268 47.2,89.5 47.0268,89.6 46.9819,99.9308" stroke="#ff0000" fill="none" stroke-width="0.08"/>
+<polygon id="A02" data-x="1.0" data-y="166.5" points="11.2248,230.184 11.21,230.3917 11.3878,230.5 90.6122,230.5 90.79,230.3917 90.7752,230.184 54.0598,178.584 53.8968,178.5 51.0056,178.4944 51.0263,177.5 66.9,177.4732 67.0,177.3 67.0,169.7 66.9,169.5268 47.2,169.5 47.0268,169.6 46.9819,179.9308" stroke="#ff0000" fill="none" stroke-width="0.08"/>
+<polygon id="A03" data-x="0.9891" data-y="242.0" points="11.2139,305.684 11.1991,305.8917 11.3769,306.0 90.6014,306.0 90.7791,305.8917 90.8009,305.7858 54.0489,254.084 53.886,254.0 48.0923,254.0 47.9293,254.084" stroke="#ff0000" fill="none" stroke-width="0.08"/>
+<polygon id="A04" data-x="99.9891" data-y="82.0" points="110.2139,145.684 110.1991,145.8917 110.3769,146.0 189.6014,146.0 189.7791,145.8917 189.8009,145.7858 153.0489,94.084 152.886,94.0 147.0923,94.0 146.9293,94.084" stroke="#ff0000" fill="none" stroke-width="0.08"/>
+<polygon id="A05" data-x="99.9891" data-y="162.0" points="110.2139,225.684 110.1991,225.8917 110.3769,226.0 189.6014,226.0 189.7791,225.8917 189.8009,225.7858 153.0489,174.084 152.886,174.0 147.0923,174.0 146.9293,174.084" stroke="#ff0000" fill="none" stroke-width="0.08"/>
+<polygon id="A06" data-x="99.9891" data-y="242.0" points="110.2139,305.684 110.1991,305.8917 110.3769,306.0 189.6014,306.0 189.7791,305.8917 189.8009,305.7858 153.0489,254.084 152.886,254.0 147.0923,254.0 146.9293,254.084" stroke="#ff0000" fill="none" stroke-width="0.08"/>
+<polygon id="A07" data-x="198.9891" data-y="82.0" points="209.2139,145.684 209.1991,145.8917 209.3769,146.0 288.6014,146.0 288.7791,145.8917 288.8009,145.7858 252.0489,94.084 251.886,94.0 246.0923,94.0 245.9293,94.084" stroke="#ff0000" fill="none" stroke-width="0.08"/>
+<polygon id="A08" data-x="198.9891" data-y="162.0" points="209.2139,225.684 209.1991,225.8917 209.3769,226.0 288.6014,226.0 288.7791,225.8917 288.8009,225.7858 252.0489,174.084 251.886,174.0 246.0923,174.0 245.9293,174.084" stroke="#ff0000" fill="none" stroke-width="0.08"/>
+<polygon id="A09" data-x="198.9891" data-y="242.0" points="209.2139,305.684 209.1991,305.8917 209.3769,306.0 288.6014,306.0 288.7791,305.8917 288.8009,305.7858 252.0489,254.084 251.886,254.0 246.0923,254.0 245.9293,254.084" stroke="#ff0000" fill="none" stroke-width="0.08"/>
+</g>
+</svg>
