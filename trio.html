@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Слой по слой · Три пъзела в 3D</title>
+<meta name="description" content="Елен, акула и таралеж с цветни текстури от шест рисунки и слоеве с дебелина 2 мм.">
+<link rel="stylesheet" href="trio-style.css">
+</head>
+<body>
+<header><div class="brand"><svg width="35" height="36" viewBox="0 0 42 42" stroke="#15493e" stroke-linejoin="round" stroke-width="2.2"><path d="M2 28 21 38 40 28 21 18Z" fill="#efb372"/><path d="M2 20 21 30 40 20 21 10Z" fill="#e1edce"/><path d="M2 12 21 22 40 12 21 2Z" fill="#31816b"/></svg>Слой по слой<a href="./" target="_blank" rel="noopener">Каталог ↗</a></div></header>
+<main>
+<nav id="models" aria-label="Избор на животно">
+<button data-q="E" class="selected"><img src="trio-E00.webp" alt=""><span>Елен<small>31 слоя</small></span></button>
+<button data-q="A"><img src="trio-A00.webp" alt=""><span>Акула<small>39 слоя</small></span></button>
+<button data-q="T"><img src="trio-T00.webp" alt=""><span>Таралеж<small>39 слоя</small></span></button>
+</nav>
+<div class="layout">
+<section id="panel">
+<div id="modes" class="tabs"><button class="on">Слайсове</button><button>Цял модел</button><button>Парчета</button><button>Рисунки</button></div>
+<div id="stage">
+<div id="holder"></div>
+<img id="poster" src="trio-E01.webp" alt="Сглобен пъзел">
+<div id="paper" hidden></div>
+<a id="sheet" hidden target="_blank" rel="noopener"><img id="ref" alt="Шестте одобрени рисунки"></a>
+<div class="tools"><button id="spin" aria-label="Автоматично завъртане" title="Автоматично завъртане">↻</button><button id="plus" aria-label="Приближи">+</button><button id="minus" aria-label="Отдалечи">−</button><button id="home" aria-label="Начално положение" title="Начало">⌂</button></div>
+</div>
+<p id="hint">Плъзни за завъртане · Приближи с два пръста или с колелцето</p>
+<div id="cams"><button class="on">3D</button><button>Страна А</button><button>Страна Б</button><button>Отпред</button><button>Отзад</button><button>Отгоре</button><button>Отдолу</button></div>
+</section>
+<aside>
+<div class="title"><span id="category">Пазители на крепостта</span><h1 id="name">Елен на звездите</h1><p id="dim"></p></div>
+<div class="settings">
+<div class="setting" id="gapBox"><div><label for="gap">Раздалечи слоевете</label><output id="mm">0 мм</output></div><input id="gap" type="range" min="0" max="4" step="0.1" value="0"></div>
+<div class="setting" id="colorBox"><div id="paint" class="tabs"><button class="on"><i></i>Цветен</button><button><i></i>Картон</button></div></div>
+<div class="stats"><div><b id="layers">31</b>слоя</div><div><b>2 мм</b>дебелина</div><div><b id="parts">79</b>детайла</div></div>
+</div>
+<div class="files"><a id="download" download>↓ &nbsp; Слайсове · GLB</a><a id="svg" download>↓ &nbsp; Контури за рязане · SVG</a></div>
+<details><summary>За модела и файловете</summary><p id="quality"></p><p>Цветовете идват от шестте рисунки. Във вюто текстурите се преливат според ъгъла. В GLB са закрепени за повърхностите и може да се виждат преходи. Картонът е изглед за оглед на формата.</p><p>В един слой може да има няколко детайла. За рязане използвай само червените контури CUT в SVG при мащаб 1:1. LABELS са номерата на слоевете. Предвиди пробен срез според материала.</p></details>
+</aside>
+</div>
+</main><script src="trio-app.js" defer></script></body></html>
